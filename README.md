@@ -1,16 +1,25 @@
-## Hi there 👋
+# Samith Ganesh
 
-<!--
-**samithganesh/samithganesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am currently a sophomore pursuing a degree in Statistics and Data Science. My academic journey is driven by a strong analytical mindset and a passion for leveraging data to derive meaningful insights. I am deeply interested in the fields of data analysis and data science, and I am also exploring opportunities in software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- **Programming Languages:** Python (primary), R, SQL, HTML, CSS, JavaScript
+- **Areas of Interest:** Data Analytics, Data Science, Statistical Modeling, Software Engineering
+
+## Notable Project
+
+### Movie Analytics
+A comprehensive project focused on analyzing film industry data to uncover trends, generate insights, and present findings through data visualization.  
+[View the repository](https://github.com/samithganesh/Movie-Analytics)
+
+## Career Interests
+
+I aspire to build a career as a data analyst or data scientist, where I can apply statistical and computational techniques to solve real-world problems and drive data-informed decision-making. I am also interested in expanding my skills within the domain of software engineering.
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/samithganesh)
+
