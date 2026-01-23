@@ -23,7 +23,7 @@ Medications,
 Lab tests, 
 Imaging, 
 Referrals, 
-Presents all drafts to physicians for one-click review and approval,
+Presents all drafts to physicians for one-click review and approval
 
 AFTER THE VISIT:
 
