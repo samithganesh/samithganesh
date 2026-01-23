@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am currently a sophomore pursuing a degree in Statistics and Data Science. My academic journey is driven by a strong analytical mindset and a passion for leveraging data to derive meaningful insights. I am deeply interested in the fields of data analysis and data science, and I am also exploring opportunities in software engineering.
+I am currently a sophomore pursuing a degree in Data Science and Statistics & Economics. My academic journey is driven by a strong analytical mindset and a passion for leveraging data to derive meaningful insights. I am deeply interested in the fields of data analysis and data science, and I am also exploring opportunities in software engineering.
 
 ## Skills
 
