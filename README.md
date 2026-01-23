@@ -14,21 +14,24 @@ I am currently a sophomore pursuing a degree in Data Science and Statistics & Ec
 ### ClinicAct
 ClinicAct is an AI-powered clinical copilot that works alongside existing Electronic Medical Record (EMR) systems.
 
-During the visit
-Listens to doctor–patient conversations in real time
-Transcribes speech and analyzes clinical intent
+DURING THE VISIT:
+
+Listens to doctor–patient conversations in real time. 
+Transcribes speech and analyzes clinical intent. 
 Automatically generates draft medical orders, including:
-Medications
-Lab tests
-Imaging
-Referrals
-Presents all drafts to physicians for one-click review and approval
-After the visit
-Generates a clear, patient-friendly visit summary
-Sends it via email and a follow-up phone call
-Allows patients to call back and ask questions in plain language
-Answers questions using only information from that specific visit
-Physicians remain fully in control. Nothing is written to the EMR without explicit approval
+Medications, 
+Lab tests, 
+Imaging, 
+Referrals, 
+Presents all drafts to physicians for one-click review and approval,
+
+AFTER THE VISIT:
+
+Generates a clear, patient-friendly visit summary. 
+Sends it via email and a follow-up phone call. 
+Allows patients to call back and ask questions in plain language. 
+Answers questions using only information from that specific visit. 
+Physicians remain fully in control. Nothing is written to the EMR without explicit approval.
 
 ### Movie Analytics
 A comprehensive project focused on analyzing film industry data to uncover trends, generate insights, and present findings through data visualization.  
