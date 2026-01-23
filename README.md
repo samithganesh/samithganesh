@@ -33,6 +33,9 @@ Allows patients to call back and ask questions in plain language.
 Answers questions using only information from that specific visit. 
 Physicians remain fully in control. Nothing is written to the EMR without explicit approval.
 
+https://devpost.com/software/clinicact?ref_content=my-projects-tab&ref_feature=my_projects
+
+
 ### Movie Analytics
 A comprehensive project focused on analyzing film industry data to uncover trends, generate insights, and present findings through data visualization.  
 [View the repository](https://github.com/samithganesh/Movie-Analytics)
